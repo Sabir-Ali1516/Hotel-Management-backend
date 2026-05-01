@@ -1,0 +1,12 @@
+# Dependency directories
+node_modules/
+
+# Local environment variables
+.env
+
+# Build folders (optional but recommended)
+dist/
+build/
+
+# Logs
+npm-debug.log*
