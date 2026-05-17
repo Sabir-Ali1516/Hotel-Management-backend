@@ -31,8 +31,6 @@ connectDB();
 // Create a write stream in append mode
 const logStream = fs.createWriteStream(logFilePath, { flags: 'a' });
 
-
-
 // Morgan to log to 'log.txt' in addition to console
 app.use(morgan('dev'));  // For console output
 app.use(morgan('combined', { stream: logStream }));  // To log to log.txt
@@ -45,8 +43,6 @@ app.get('/', (req, res) => {
   res.send('It\'s my main site');
 });
 
-// app.listen(port, () => {
-//   console.log(`Server connected on http://localhost:${port}`);
-// });
-
-module.exports=app
+app.listen(port, () => {
+  console.log(`Server connected on http://localhost:${port}`);
+});
